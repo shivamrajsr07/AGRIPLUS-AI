@@ -1,0 +1,14 @@
+{
+  "name": "agripulse-ai",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix backend\" \"npm run dev --prefix frontend\"",
+    "install:all": "npm install --prefix frontend && python -m pip install -r backend/requirements.txt",
+    "seed": "python scripts/generate_data.py",
+    "benchmark": "python gpu/benchmark.py"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
